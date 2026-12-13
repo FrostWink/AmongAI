@@ -12,17 +12,6 @@ The main idea is to create a simulation where characters can independently move 
 
 This is a fan project created for experimentation and entertainment. It is not affiliated with or endorsed by Innersloth.
 
-## Where Are the Releases?
-
-**There are currently no official releases available.**
-
-Among AI is still in active development and is currently in a very early and unfinished state.
-
-Many features are experimental, some mechanics may not work as intended, and bugs are expected.
-
-Official releases will be published on the GitHub Releases page when the project reaches a suitable state.
-
-[Among AI — Releases](https://github.com/FrostWink/AmongAI/releases)
 
 ## About AI in Game
 
