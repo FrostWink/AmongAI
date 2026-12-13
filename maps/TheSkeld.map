@@ -1,0 +1,162 @@
+{
+    "format": "AmongAI Hammer Map",
+    "version": 1,
+    "name": "TheSkeld",
+    "objects": [
+        {
+            "id": "wall_352489",
+            "type": "wall",
+            "x": -5,
+            "y": -7,
+            "transparency": 0.0,
+            "collision": true,
+            "color": [
+                120,
+                120,
+                120
+            ]
+        },
+        {
+            "id": "wall_652518",
+            "type": "wall",
+            "x": -4,
+            "y": -7,
+            "transparency": 0.0,
+            "collision": true,
+            "color": [
+                120,
+                120,
+                120
+            ]
+        },
+        {
+            "id": "wall_969135",
+            "type": "wall",
+            "x": -3,
+            "y": -7,
+            "transparency": 0.0,
+            "collision": true,
+            "color": [
+                120,
+                120,
+                120
+            ]
+        },
+        {
+            "id": "wall_151532",
+            "type": "wall",
+            "x": -2,
+            "y": -7,
+            "transparency": 0.0,
+            "collision": true,
+            "color": [
+                120,
+                120,
+                120
+            ]
+        },
+        {
+            "id": "wall_611038",
+            "type": "wall",
+            "x": -5,
+            "y": -6,
+            "transparency": 0.0,
+            "collision": true,
+            "color": [
+                120,
+                120,
+                120
+            ]
+        },
+        {
+            "id": "wall_695248",
+            "type": "wall",
+            "x": -1,
+            "y": -6,
+            "transparency": 0.0,
+            "collision": true,
+            "color": [
+                120,
+                120,
+                120
+            ]
+        },
+        {
+            "id": "wall_626775",
+            "type": "wall",
+            "x": 0,
+            "y": -7,
+            "transparency": 0.0,
+            "collision": true,
+            "color": [
+                120,
+                120,
+                120
+            ]
+        },
+        {
+            "id": "vent_412487",
+            "type": "vent",
+            "x": -1,
+            "y": -7,
+            "links": [
+                "vent_497934",
+                "vent_457669"
+            ]
+        },
+        {
+            "id": "vent_497934",
+            "type": "vent",
+            "x": -9,
+            "y": -1,
+            "links": [
+                "vent_412487",
+                "vent_457669"
+            ]
+        },
+        {
+            "id": "vent_457669",
+            "type": "vent",
+            "x": 4,
+            "y": -4,
+            "links": [
+                "vent_412487",
+                "vent_497934"
+            ]
+        },
+        {
+            "id": "task_519074",
+            "type": "task",
+            "x": -9,
+            "y": -6,
+            "for_all": true,
+            "duration": "8s",
+            "activation_task": "task_435755"
+        },
+        {
+            "id": "task_435755",
+            "type": "task",
+            "x": -1,
+            "y": -10,
+            "for_all": true,
+            "duration": "3s",
+            "activation_task": ""
+        },
+        {
+            "id": "task_204804",
+            "type": "task",
+            "x": -12,
+            "y": -9,
+            "for_all": true,
+            "duration": "15s",
+            "activation_task": "task_519074"
+        },
+        {
+            "id": "event_302023",
+            "type": "event",
+            "x": -3,
+            "y": -2,
+            "event_type": "Кнопка экстренного собрания"
+        }
+    ]
+}
